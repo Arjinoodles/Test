@@ -1,5 +1,5 @@
 #include "stack.h"
-
+#include <stdio.h>
 void StackInit(struct Stack *stack) {
     stack->currentItemIndex = -1; // Standard for an empty stack 
     stack->initialized = TRUE;    // Use constant from BOARD.h 
